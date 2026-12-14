@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.wotw",
+  "appName": "War of the Worlds",
+  "webDir": "dist",
+  "backgroundColor": "#14110f",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}
